@@ -70,7 +70,7 @@ npx astro build             # build statique dans dist/
 - `src/pages/index.astro` : World (WebGL) + Hero + Work (galerie), puis Studio
   et Footer.
 - `src/pages/work/index.astro` : l'herbier, deux lectures. **Sheets** : grille
-  serrée (4 colonnes ≥ 1280 px, 3, 2, 1), planches toutes en 4:5 avec
+  sur deux colonnes (une sur téléphone, demandé par Ryan en novembre 2026), planches toutes en 4:5 avec
   l'étiquette d'herbier *dans* la photo (dépliée au survol), une ligne « nom —
   année » dessous ; la dernière case est une planche vide « Yours? » qui mène au
   contact. Ryan a refusé une fleur 3D par projet et les grandes cartes larges.
