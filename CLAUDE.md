@@ -115,9 +115,11 @@ npx astro build             # build statique dans dist/
   planche), `os/Window.astro` (fenêtres de la galerie).
 - `src/data/projects.ts` : les projets, **tous réels** : Loum (studioloum.com,
   captures du site uniquement, jamais les projets de Loum), Farmlize
-  (source sur le Mac dans `~/Documents/Dev/farmlize`) et Road to Glory
+  (source sur le Mac dans `~/Documents/Dev/farmlize`), Road to Glory
   (« Belgium 2018 », slug `belgium-2018` ; source sur le PC dans
-  `Documents/EditoBelgique`, lecture seule). **Adresses** (`url`), données par
+  `Documents/EditoBelgique`, lecture seule) et Olfact (source et case sur le PC
+  dans `Documents/OLFACT`, lecture seule ; en ligne sur
+  `olfact.studiohyphe.com`, vérifié le 26 novembre 2026). **Adresses** (`url`), données par
   Ryan en novembre 2026 : `studioloum.com`, `farmlize.studiohyphe.com` et
   `roadtoglory.studiohyphe.com`. Les deux sous-domaines du studio n'existaient
   pas encore ce jour-là (Ryan les crée) ; les captures des fiches ont été faites
@@ -141,8 +143,8 @@ npx astro build             # build statique dans dist/
   crf 27 ; un film remplacé change de nom de fichier, les médias restent un
   jour en cache). Celui de Road to Glory reste à faire. Les cinq projets fictifs du début ont été
   retirés en novembre 2026, à la demande de Ryan : ne pas en réinventer. La
-  galerie de l'accueil montre les quatre premiers ; tant qu'il y en a moins,
-  la fin de galerie dit « That was all of them, for now ».
+  galerie de l'accueil montre les quatre premiers (Olfact est le quatrième) ;
+  tant qu'il y en a moins, la fin de galerie dit « That was all of them, for now ».
   Les images de la fiche Farmlize sont sept planches fixes composées (pages,
   composants isolés, illustrations), dans l'esprit des références de Ryan : tout
   vient de captures du site en ligne, sans texte ajouté. Leur source
@@ -160,6 +162,19 @@ npx astro build             # build statique dans dist/
   sont relevées dans `cases/belgium/credits.json` et créditées par le champ
   `credits` du projet, affiché sous « What we did ». **À refaire si une planche
   ou une vidéo change.**
+  **Olfact** (slug `olfact`) est aussi un projet du studio (`client:
+  'Ourselves'`) : une archive de parfums de niche, rien à vendre. Ses chiffres
+  (39 parfums, 13 maisons, 53 matières) se lisent sur le site. Sa fiche
+  alterne huit planches fixes (`OLFACT/case/hd`, en webp avec `sharp`) et sept
+  boucles (`OLFACT/video/micro`, 5,8 s, en 1600 × 900 ou 864 × 1080, sans son,
+  crf 27) ; la huitième boucle (M1, le hero) est la vidéo du haut de page, et le
+  showreel (`OLFACT/video/olfact-reel.mp4`, 1600 × 900, sans son, crf 27) est
+  son film. Les boucles 4:5 se rangent par trois comme les planches hautes
+  (`[slug].astro` passe `video` et `poster` aux planches 4:5). Les flacons
+  montrés sont les images des maisons (elles restent à elles), les plantes
+  viennent de Wikimedia Commons, les fonds d'Unsplash : le champ `credits` le
+  dit et renvoie aux crédits du site Olfact. L'image de partage fige la vidéo du
+  haut à 2,2 s (`og-jobs.json`).
 - `src/lib/seo.ts` : tout ce que lisent les moteurs et les réseaux — titres et
   descriptions des fiches, textes alternatifs des couvertures, données
   structurées JSON-LD (studio, site, page, fil d'Ariane, projet). Le `<head>`
@@ -241,7 +256,7 @@ npx astro build             # build statique dans dist/
 
 ## À relire / ouvert
 
-- Textes rédigés par Claude à valider : fiches Farmlize et Road to Glory (et
+- Textes rédigés par Claude à valider : fiches Farmlize, Road to Glory et Olfact (et
   son nom, choisi faute de chiffres en Parceh), savoir-faire du studio
   (`site.ts`), coordonnées provisoires.
 - Road to Glory : les photos des planches sont sous CC BY-SA (partage à

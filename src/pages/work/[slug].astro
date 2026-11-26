@@ -94,6 +94,8 @@ const palette = [
 								fig={fig(row.n + j)}
 								caption={plate.caption}
 								ratio="4/5"
+								video={plate.kind === 'video'}
+								poster={plate.poster}
 							/>
 						))}
 					</div>
@@ -151,6 +153,8 @@ const palette = [
 								fig={fig(row.n + j)}
 								caption={plate.caption}
 								ratio="4/5"
+								video={plate.kind === 'video'}
+								poster={plate.poster}
 							/>
 						))}
 					</div>

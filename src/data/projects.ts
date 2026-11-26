@@ -243,4 +243,66 @@ export const projects: Project[] = [
 			],
 		},
 	},
+	{
+		// Olfact : une archive de parfums de niche, projet du studio (pas de client). Les
+		// chiffres se lisent sur le site lui-même (compteur de l'accueil) ; les flacons sont
+		// les images des maisons, les planches de plantes viennent de Wikimedia Commons.
+		slug: 'olfact',
+		tagline: 'Scents, on paper',
+		locality: 'Belgium',
+		name: 'Olfact',
+		client: 'Ourselves',
+		year: 2026,
+		category: 'Editorial archive',
+		services: ['Art direction', 'Web design', 'Creative development', 'Research'],
+		summary: 'An independent archive of niche perfumery: real fragrances, read by house, by material and by feeling.',
+		highlight: 'archive',
+		intro:
+			'Olfact is an archive of things that cannot be photographed. Nobody asked us for this one: we wanted to see if a website could hold a smell. It keeps real niche perfumes the way people collect records, by house, by material and by the feeling they leave. Nothing on it is for sale.',
+		challenge:
+			'Show something you cannot see, keep a shelf of bottles from looking like a shop window, and never print a fact we could not check.',
+		approach: [
+			'A paper-coloured page cut into chapters, with giant letters that rise one line at a time. The fragrances run on a pinned sideways track, one house per scene, and the menu waits on a rail at the side.',
+			'Four ways in: by fragrance, by house, by material and by sensation. Skin, smoke, earth, sweet and floral each get their own picture, and the index opens as a list or as a gallery, with a picture on hover.',
+			'Every entry is a real perfume. Facts come from the house or from public references, each page lists its sources, and a year or a perfumer we could not verify stays empty.',
+		],
+		results: [
+			{ value: '39', label: 'real fragrances in the archive' },
+			{ value: '13', label: 'houses, from Aesop to Zoologist' },
+			{ value: '53', label: 'materials in the index' },
+		],
+		visual: { kind: 'strata', seed: 23, bg: '#eee9df', line: '#0f0e0c', accent: '#6e1424' },
+		url: 'olfact.studiohyphe.com',
+		// Ce que montrent les images de la fiche : flacons et natures mortes des maisons,
+		// planches de plantes (Wikimedia Commons), fonds d'Unsplash. Tout est crédité sur le site.
+		credits:
+			'The bottles and still lifes seen in these images are the houses’ own pictures and remain theirs. The plant photographs come from Wikimedia Commons (CC BY and CC BY-SA) and the backgrounds from Unsplash. Each one is credited on the archive, next to the fragrance or the material it shows.',
+		media: {
+			cover: '/work/olfact/home.webp',
+			heroVideo: '/work/olfact/home.mp4',
+			heroPoster: '/work/olfact/home-poster.webp',
+			heroCaption: 'motion, a world of scents',
+			// Le showreel du site (monté dans OLFACT/video, réencodé ici en 1600 × 900, sans son)
+			reel: { src: '/work/olfact/reel.mp4', poster: '/work/olfact/reel-poster.webp', caption: 'film, the archive in thirty seconds' },
+			// Huit planches fixes et sept courtes boucles (OLFACT/case/hd et video/micro),
+			// en alternance ; la huitième boucle est la vidéo du haut de page
+			gallery: [
+				{ src: '/work/olfact/pages.webp', ratio: '16/9', caption: 'the pages, a wall of screens' },
+				{ src: '/work/olfact/stack.webp', ratio: '4/5', caption: 'fragrance pages, Santal and Portrait of a Lady' },
+				{ src: '/work/olfact/index-gallery.mp4', ratio: '4/5', caption: 'motion, the index as a gallery', kind: 'video', poster: '/work/olfact/index-gallery-poster.webp' },
+				{ src: '/work/olfact/m-houses.webp', ratio: '4/5', caption: 'the houses, a picture on hover' },
+				{ src: '/work/olfact/track.mp4', ratio: '16/9', caption: 'motion, the fragrances on a sideways track', kind: 'video', poster: '/work/olfact/track-poster.webp' },
+				{ src: '/work/olfact/fragrance.webp', ratio: '16/9', caption: 'fragrance page, Portrait of a Lady' },
+				{ src: '/work/olfact/portrait.mp4', ratio: '4/5', caption: 'motion, top, heart and base', kind: 'video', poster: '/work/olfact/portrait-poster.webp' },
+				{ src: '/work/olfact/m-track.webp', ratio: '4/5', caption: 'the track, one house per scene' },
+				{ src: '/work/olfact/matter.mp4', ratio: '4/5', caption: 'motion, iris, vetiver, sandalwood', kind: 'video', poster: '/work/olfact/matter-poster.webp' },
+				{ src: '/work/olfact/sensations.mp4', ratio: '16/9', caption: 'motion, skin, smoke, earth, sweet', kind: 'video', poster: '/work/olfact/sensations-poster.webp' },
+				{ src: '/work/olfact/pages-2.webp', ratio: '4/5', caption: 'the pages, index, materials, a molecule' },
+				{ src: '/work/olfact/houses.mp4', ratio: '4/5', caption: 'motion, the houses, one by one', kind: 'video', poster: '/work/olfact/houses-poster.webp' },
+				{ src: '/work/olfact/menu.webp', ratio: '4/5', caption: 'the menu, a rail at the side' },
+				{ src: '/work/olfact/index-list.mp4', ratio: '16/9', caption: 'motion, the index as a list', kind: 'video', poster: '/work/olfact/index-list-poster.webp' },
+				{ src: '/work/olfact/footer.webp', ratio: '16/9', caption: 'the footer, everything can be seen' },
+			],
+		},
+	},
 ];
