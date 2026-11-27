@@ -145,6 +145,15 @@ npx astro build             # build statique dans dist/
   retirés en novembre 2026, à la demande de Ryan : ne pas en réinventer. La
   galerie de l'accueil montre les quatre premiers (Olfact est le quatrième) ;
   tant qu'il y en a moins, la fin de galerie dit « That was all of them, for now ».
+  La fiche **Loum** garde ses captures du site (quatre larges, sept de
+  téléphone) et y mêle **huit boucles 4:5** du site en mouvement : la série
+  `loumv2/video/out/instagram` (lecture seule ; `out/awwwards` est la même en
+  4:3, plus ancienne), réencodée en 864 × 1080, 30 i/s, sans son, crf 27,
+  poster webp pris à 1,5 s (la première image est vide). Toutes montrent
+  studioloum.com, jamais un projet seul. Ordre : planche large, puis des
+  rangées de trois (fixes et boucles mêlées) : index → `loader`, `sheet`,
+  puis `hover` ; Biche → `transition`, `project-page` ; Lire le rap → `next` ;
+  about → `menu`, `phone`. Le haut de page reste `grid.mp4`.
   Les images de la fiche Farmlize sont sept planches fixes composées (pages,
   composants isolés, illustrations), dans l'esprit des références de Ryan : tout
   vient de captures du site en ligne, sans texte ajouté. Leur source
