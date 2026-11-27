@@ -175,15 +175,26 @@ export const projects: Project[] = [
 			// Le film du projet (monté par Ryan dans Farmlize/teaser, réencodé ici en 1600 × 900, sans son)
 			reel: { src: '/work/farmlize/teaser-hd.mp4', poster: '/work/farmlize/teaser-poster.webp', caption: 'film, the project in thirty seconds' },
 			// Sept planches fixes, composées à partir du site en ligne (pages, composants
-			// isolés, illustrations) : sources et pièces dans cases/farmlize, hors git
+			// isolés, illustrations) : sources et pièces dans cases/farmlize, hors git.
+			// Entre elles, neuf courtes boucles 4:5 (Farmlize/teaser/out/Case, réencodées en
+			// 864 × 1080, sans son) : chaque rangée de trois mêle une planche et deux boucles.
 			gallery: [
 				{ src: '/work/farmlize/pages.webp', ratio: '16/9', caption: 'the pages, home, explorer and the three steps' },
 				{ src: '/work/farmlize/m-pages.webp', ratio: '4/5', caption: 'mobile, the screens' },
-				{ src: '/work/farmlize/pieces.webp', ratio: '4/5', caption: 'components, a handful' },
-				{ src: '/work/farmlize/scenes.webp', ratio: '4/5', caption: 'illustrations, the six scenes' },
+				{ src: '/work/farmlize/screens.mp4', ratio: '4/5', caption: 'motion, the screens, one over the other', kind: 'video', poster: '/work/farmlize/screens-poster.webp' },
+				{ src: '/work/farmlize/onboarding.mp4', ratio: '4/5', caption: 'motion, the onboarding, step by step', kind: 'video', poster: '/work/farmlize/onboarding-poster.webp' },
 				{ src: '/work/farmlize/farm-pieces.webp', ratio: '16/9', caption: 'components, a farm page in pieces' },
+				{ src: '/work/farmlize/tiles.mp4', ratio: '4/5', caption: 'motion, the produce tiles turn', kind: 'video', poster: '/work/farmlize/tiles-poster.webp' },
+				{ src: '/work/farmlize/pieces.webp', ratio: '4/5', caption: 'components, a handful' },
+				{ src: '/work/farmlize/calendar.mp4', ratio: '4/5', caption: 'motion, the seasonal calendar, month by month', kind: 'video', poster: '/work/farmlize/calendar-poster.webp' },
 				{ src: '/work/farmlize/produce.webp', ratio: '16/9', caption: 'illustrations, produce, seasons and farm covers' },
+				{ src: '/work/farmlize/characters.mp4', ratio: '4/5', caption: 'motion, the characters', kind: 'video', poster: '/work/farmlize/characters-poster.webp' },
+				{ src: '/work/farmlize/scenes.webp', ratio: '4/5', caption: 'illustrations, the six scenes' },
+				{ src: '/work/farmlize/fields.mp4', ratio: '4/5', caption: 'motion, the fields, band by band', kind: 'video', poster: '/work/farmlize/fields-poster.webp' },
 				{ src: '/work/farmlize/pages-2.webp', ratio: '16/9', caption: 'the pages, farm, seasons, onboarding, producers' },
+				{ src: '/work/farmlize/transitions.mp4', ratio: '4/5', caption: 'motion, the loader and the transitions', kind: 'video', poster: '/work/farmlize/transitions-poster.webp' },
+				{ src: '/work/farmlize/ride.mp4', ratio: '4/5', caption: 'motion, a bike ride past the farms', kind: 'video', poster: '/work/farmlize/ride-poster.webp' },
+				{ src: '/work/farmlize/garden.mp4', ratio: '4/5', caption: 'motion, flowers grow on the home page', kind: 'video', poster: '/work/farmlize/garden-poster.webp' },
 			],
 		},
 	},

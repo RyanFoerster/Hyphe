@@ -149,6 +149,14 @@ npx astro build             # build statique dans dist/
   composants isolés, illustrations), dans l'esprit des références de Ryan : tout
   vient de captures du site en ligne, sans texte ajouté. Leur source
   (`cases/farmlize/planches.html` et ses pièces) reste hors git, comme `social/`.
+  Entre elles, comme sur Olfact, **neuf boucles 4:5** : la sélection de Ryan dans
+  `Farmlize/teaser/out/Case` (lecture seule ; `teaser/out/shorts` en garde une
+  série plus longue, non utilisée), réencodées en 864 × 1080, 30 i/s, sans son,
+  crf 27, avec un poster webp. Ordre : planche large, puis une rangée de trois
+  (une planche, deux boucles), quatre fois : pages → écrans, `screens`,
+  `onboarding` ; pièces d'une ferme → `tiles`, composants, `calendar` ;
+  produits → `characters`, scènes, `fields` ; pages 2 → `transitions`, `ride`,
+  `garden`. Le haut de page reste `home.mp4` (aucune boucle n'est en 16:9).
   **Road to Glory** est un projet du studio, pas une commande : `client:
   'Ourselves'`, aucun client à inventer. Son nom s'écrit sans « 2018 » parce que
   Parceh n'a pas de chiffres. Sa fiche a sept planches du même style et trois
