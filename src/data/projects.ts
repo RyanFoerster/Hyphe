@@ -249,6 +249,9 @@ export const projects: Project[] = [
 			heroVideo: '/work/belgium-2018/home.mp4',
 			heroPoster: '/work/belgium-2018/home-poster.webp',
 			heroCaption: 'motion, the poster opens on chapter one',
+			// Son film (cases/belgium/teaser/out/roadtoglory-case-16x9.mp4, 1600 × 900, 30 i/s, sans son,
+			// crf 27) prend la première planche, juste sous le haut de la fiche
+			reel: { src: '/work/belgium-2018/reel.mp4', poster: '/work/belgium-2018/reel-poster.webp', caption: 'film, the project in thirty seconds' },
 			// Sept planches fixes et trois courtes boucles, composées à partir du site en ligne
 			// (pages, composants isolés, dessins) : sources et pièces dans cases/belgium, hors git
 			gallery: [

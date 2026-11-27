@@ -141,7 +141,7 @@ npx astro build             # build statique dans dist/
   son, crf 27). Farmlize aussi (`teaser-hd.mp4`, depuis
   `Documents/Farmlize/teaser/out/farmlize-case-16x9-hd.mp4`, ramené à 30 i/s,
   crf 27 ; un film remplacé change de nom de fichier, les médias restent un
-  jour en cache). Celui de Road to Glory reste à faire. Les cinq projets fictifs du début ont été
+  jour en cache). Road to Glory a aussi le sien (`reel.mp4`, depuis `cases/belgium/teaser/out/roadtoglory-case-16x9.mp4`, 1600 × 900, 30 i/s, sans son, crf 27 ; posé le 27 novembre 2026). Les cinq projets fictifs du début ont été
   retirés en novembre 2026, à la demande de Ryan : ne pas en réinventer. La
   galerie de l'accueil montre les quatre premiers (Olfact est le quatrième) ;
   tant qu'il y en a moins, la fin de galerie dit « That was all of them, for now ».
