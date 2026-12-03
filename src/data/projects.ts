@@ -144,7 +144,7 @@ const all: Project[] = [
 				{ src: '/work/pip/wall.webp', ratio: '16/9', caption: 'the screens, from the first dive to the score' },
 				{ src: '/work/pip/stack.webp', ratio: '4/5', caption: 'the home and a dive' },
 				{ src: '/work/pip/pip.mp4', ratio: '4/5', caption: 'motion, Pip up close', kind: 'video', poster: '/work/pip/pip-poster.webp' },
-				{ src: '/work/pip/loader.webp', ratio: '4/5', caption: 'the loader, a lantern in the dark' },
+				{ src: '/work/pip/abyss.webp', ratio: '4/5', caption: 'The Abyss, past three thousand metres' },
 				{ src: '/work/pip/dive.mp4', ratio: '16/9', caption: 'motion, hold to dive, collect pearls', kind: 'video', poster: '/work/pip/dive-poster.webp' },
 				{ src: '/work/pip/zones.webp', ratio: '16/9', caption: 'four seas, from The Blue to The Abyss' },
 				{ src: '/work/pip/descent.mp4', ratio: '4/5', caption: 'motion, one long dive, four times faster', kind: 'video', poster: '/work/pip/descent-poster.webp' },

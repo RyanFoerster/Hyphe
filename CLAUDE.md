@@ -212,7 +212,7 @@ npx astro build             # build statique dans dist/
   son, crf 27, poster à 5 s) en première planche, huit planches fixes
   (`case/hd`, en webp avec `sharp`) et sept boucles (`case/video-hd`, 5,7 s,
   1600 × 900 ou 864 × 1080) ; la huitième boucle (01 hero) est la vidéo du
-  haut de page. Ordre : `wall` ; `stack`, `pip`, `loader` ; `dive` ; `zones` ;
+  haut de page. Ordre : `wall` ; `stack`, `pip`, `abyss` (recadrage 4:5 de `case/shots/deep-abyss.png`, à la place du loader, demandé par Ryan) ; `dive` ; `zones` ;
   `descent`, `column`, `window` ; `worlds` ; `suits` (planche) ; `nacre`
   (planche, boucle) ; `suits` (boucle) ; `home`. La planche `column` montre un
   classement aux noms d'exemple (le case répondait à l'API avec des lignes de
