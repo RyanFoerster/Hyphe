@@ -181,7 +181,7 @@ export function projectSchema(p: Project) {
 			creator: { '@id': STUDIO },
 			// Fictif : une étude du studio, sans date de livraison ni site en ligne.
 			// Réel : l'année, et l'adresse où l'ouvrage se visite.
-			...(p.concept ? { creativeWorkStatus: 'Concept' } : { dateCreated: String(p.year), ...(p.url && { sameAs: `https://${p.url}` }) }),
+			...(p.concept ? { creativeWorkStatus: 'Concept' } : { dateCreated: p.date, ...(p.url && { sameAs: `https://${p.url}` }) }),
 		},
 	];
 }

@@ -117,9 +117,20 @@ npx astro build             # build statique dans dist/
   captures du site uniquement, jamais les projets de Loum), Farmlize
   (source sur le Mac dans `~/Documents/Dev/farmlize`), Road to Glory
   (« Belgium 2018 », slug `belgium-2018` ; source sur le PC dans
-  `Documents/EditoBelgique`, lecture seule) et Olfact (source et case sur le PC
+  `Documents/EditoBelgique`, lecture seule), Olfact (source et case sur le PC
   dans `Documents/OLFACT`, lecture seule ; en ligne sur
-  `olfact.studiohyphe.com`, vérifié le 26 novembre 2026). **Adresses** (`url`), données par
+  `olfact.studiohyphe.com`, vérifié le 26 novembre 2026) et Pip (source et case
+  sur le PC dans `Documents/abyss-game`, lecture seule ; en ligne sur
+  `pip.studiohyphe.com`, vérifié le 3 décembre 2026).
+  **Ordre : du plus récent au plus ancien, partout.** Chaque projet a une `date`
+  (début du projet, AAAA-MM-JJ) et `projects` est trié dessus : l'orbite de
+  l'accueil, la galerie, `/work` (Photos et Liste), les numéros (No. 001,
+  fig. 01, « 01/05 ») et le projet suivant en bas de fiche en découlent. Dates
+  retenues (`year` ne départage pas, tout est en 2026) : Pip 1er décembre
+  (fichiers les plus anciens du dossier), Olfact 17 novembre (idem, pas de git),
+  Road to Glory 11 novembre, Farmlize 5 novembre, Loum 4 novembre (premiers
+  commits). La `date` sort aussi en `dateCreated` dans le JSON-LD. Un nouveau
+  projet décale les numéros : refaire alors toutes les images de partage. **Adresses** (`url`), données par
   Ryan en novembre 2026 : `studioloum.com`, `farmlize.studiohyphe.com` et
   `roadtoglory.studiohyphe.com`. Les deux sous-domaines du studio n'existaient
   pas encore ce jour-là (Ryan les crée) ; les captures des fiches ont été faites
@@ -143,7 +154,7 @@ npx astro build             # build statique dans dist/
   crf 27 ; un film remplacé change de nom de fichier, les médias restent un
   jour en cache). Road to Glory a aussi le sien (`reel.mp4`, depuis `cases/belgium/teaser/out/roadtoglory-case-16x9.mp4`, 1600 × 900, 30 i/s, sans son, crf 27 ; posé le 27 novembre 2026). Les cinq projets fictifs du début ont été
   retirés en novembre 2026, à la demande de Ryan : ne pas en réinventer. La
-  galerie de l'accueil montre les quatre premiers (Olfact est le quatrième) ;
+  galerie de l'accueil montre les quatre plus récents (Loum en sort) ;
   tant qu'il y en a moins, la fin de galerie dit « That was all of them, for now ».
   La fiche **Loum** garde ses captures du site (quatre larges, sept de
   téléphone) et y mêle **huit boucles 4:5** du site en mouvement : la série
@@ -192,6 +203,21 @@ npx astro build             # build statique dans dist/
   viennent de Wikimedia Commons, les fonds d'Unsplash : le champ `credits` le
   dit et renvoie aux crédits du site Olfact. L'image de partage fige la vidéo du
   haut à 2,2 s (`og-jobs.json`).
+  **Pip** (slug `pip`) est un jeu du studio (`client: 'Ourselves'`) : un petit
+  chat en scaphandre, une plongée sans fin, un seul geste (maintenir pour
+  plonger). Le jeu s'appelle « Pip! » ; Parceh n'a pas de « ! », la fiche dit
+  « Pip ». Ses chiffres (un bouton, quatre mers dessinées puis sans fin, six
+  tenues) se lisent dans le code du jeu. Sa fiche suit le modèle d'Olfact :
+  le showreel (`abyss-game/video/pip-showreel.mp4`, 1600 × 900, 30 i/s, sans
+  son, crf 27, poster à 5 s) en première planche, huit planches fixes
+  (`case/hd`, en webp avec `sharp`) et sept boucles (`case/video-hd`, 5,7 s,
+  1600 × 900 ou 864 × 1080) ; la huitième boucle (01 hero) est la vidéo du
+  haut de page. Ordre : `wall` ; `stack`, `pip`, `loader` ; `dive` ; `zones` ;
+  `descent`, `column`, `window` ; `worlds` ; `suits` (planche) ; `nacre`
+  (planche, boucle) ; `suits` (boucle) ; `home`. La planche `column` montre un
+  classement aux noms d'exemple (le case répondait à l'API avec des lignes de
+  démo) : la légende le dit. Rien de tiers à créditer (musique du showreel
+  coupée). L'image de partage fige la vidéo du haut à 2,8 s.
 - `src/lib/seo.ts` : tout ce que lisent les moteurs et les réseaux — titres et
   descriptions des fiches, textes alternatifs des couvertures, données
   structurées JSON-LD (studio, site, page, fil d'Ariane, projet). Le `<head>`

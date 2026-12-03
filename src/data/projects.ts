@@ -12,6 +12,8 @@ export interface Project {
 	name: string;
 	client: string;
 	year: number;
+	/** Le début du projet (AAAA-MM-JJ) : il range les projets, du plus récent au plus ancien */
+	date: string;
 	category: string;
 	services: string[];
 	/** Une phrase pour les cartes et le partage */
@@ -96,7 +98,67 @@ export function platesOf(p: Project): Plate[] {
 /** Une image 4:5 d'un projet (planches de l'herbier, cartes) */
 export const portraitOf = (p: Project, i = 0) => platesOf(p).filter((x) => x.ratio === '4/5' && x.kind !== 'video')[i]?.src ?? coverOf(p);
 
-export const projects: Project[] = [
+const all: Project[] = [
+	{
+		// Pip : un jeu du studio, pas une commande (client « Ourselves »). Les faits se lisent
+		// dans le code du jeu (Documents/abyss-game, lecture seule). Le nom du jeu est « Pip! » :
+		// Parceh n'a pas de point d'exclamation, la fiche dit « Pip ».
+		slug: 'pip',
+		tagline: 'A little cat, a very big ocean',
+		locality: 'Belgium',
+		name: 'Pip',
+		client: 'Ourselves',
+		year: 2026,
+		date: '2026-12-01',
+		category: 'Browser game',
+		services: ['Game design', 'Art direction', '3D', 'Creative development'],
+		summary: 'A little cat in a diving suit and an ocean that never ends: a one-finger game you play in the browser.',
+		highlight: 'little cat',
+		intro:
+			'Pip is a little cat in a diving suit, and the ocean below never ends. Nobody asked us for this one: we wanted a game you understand in a second and play with one finger, right in the browser. Hold to dive, let go to float, dodge what lives down there and bring back pearls.',
+		challenge:
+			'Keep it to a single gesture that anyone gets at once, give good players a reason to dive one more time, and make a whole sea feel soft and alive without a single picture file.',
+		approach: [
+			'One gesture. Hold to dive, release to float up, and where your finger rests sets the speed. Air runs out as you go down: bubbles give some back, and everything that stings takes some away.',
+			'Four seas drawn by hand, from The Blue to The Abyss, then new ones made up as you go, for ever. Nothing caps the depth: the score is simply the metres you reached plus what you picked up on the way.',
+			'Pip and the whole sea are built in code with three.js, and the sound is synthesised in the browser, with no audio files. The pearls you bring back buy suits, six of them, up to the Nacre Sovereign.',
+			'An online leaderboard. A small Cloudflare worker checks every score against the rules of the game before it counts.',
+		],
+		results: [
+			{ value: '1', label: 'button, hold to dive' },
+			{ value: '4', label: 'seas drawn by hand, then endless ones' },
+			{ value: '6', label: 'suits to buy with pearls' },
+		],
+		visual: { kind: 'bloom', seed: 31, bg: '#0b1030', line: '#9be8d8', accent: '#ff5a4e' },
+		url: 'pip.studiohyphe.com',
+		media: {
+			cover: '/work/pip/home.webp',
+			heroVideo: '/work/pip/home.mp4',
+			heroPoster: '/work/pip/home-poster.webp',
+			heroCaption: 'motion, the lantern lights up the lagoon',
+			// Le showreel (abyss-game/video/pip-showreel.mp4, 1600 × 900, 30 i/s, sans son, crf 27)
+			reel: { src: '/work/pip/reel.mp4', poster: '/work/pip/reel-poster.webp', caption: 'film, the game in thirty seconds' },
+			// Huit planches fixes (abyss-game/case/hd) et sept boucles (case/video-hd), en
+			// alternance ; la huitième boucle est la vidéo du haut de page
+			gallery: [
+				{ src: '/work/pip/wall.webp', ratio: '16/9', caption: 'the screens, from the first dive to the score' },
+				{ src: '/work/pip/stack.webp', ratio: '4/5', caption: 'the home and a dive' },
+				{ src: '/work/pip/pip.mp4', ratio: '4/5', caption: 'motion, Pip up close', kind: 'video', poster: '/work/pip/pip-poster.webp' },
+				{ src: '/work/pip/loader.webp', ratio: '4/5', caption: 'the loader, a lantern in the dark' },
+				{ src: '/work/pip/dive.mp4', ratio: '16/9', caption: 'motion, hold to dive, collect pearls', kind: 'video', poster: '/work/pip/dive-poster.webp' },
+				{ src: '/work/pip/zones.webp', ratio: '16/9', caption: 'four seas, from The Blue to The Abyss' },
+				{ src: '/work/pip/descent.mp4', ratio: '4/5', caption: 'motion, one long dive, four times faster', kind: 'video', poster: '/work/pip/descent-poster.webp' },
+				{ src: '/work/pip/column.webp', ratio: '4/5', caption: 'the score, the leaderboard with sample names, The Dark' },
+				{ src: '/work/pip/window.mp4', ratio: '4/5', caption: 'motion, the home opens on a dive', kind: 'video', poster: '/work/pip/window-poster.webp' },
+				{ src: '/work/pip/worlds.mp4', ratio: '16/9', caption: 'motion, one sea after another', kind: 'video', poster: '/work/pip/worlds-poster.webp' },
+				{ src: '/work/pip/suits.webp', ratio: '16/9', caption: 'the six suits' },
+				{ src: '/work/pip/nacre.webp', ratio: '4/5', caption: 'the legendary suit, Nacre Sovereign' },
+				{ src: '/work/pip/nacre.mp4', ratio: '4/5', caption: 'motion, Pip puts it on', kind: 'video', poster: '/work/pip/nacre-poster.webp' },
+				{ src: '/work/pip/suits.mp4', ratio: '16/9', caption: 'motion, the wardrobe, one suit per beat', kind: 'video', poster: '/work/pip/suits-poster.webp' },
+				{ src: '/work/pip/home.webp', ratio: '16/9', caption: 'the home, a window on the lagoon' },
+			],
+		},
+	},
 	{
 		slug: 'loum',
 		tagline: 'Endless contact sheet',
@@ -104,6 +166,7 @@ export const projects: Project[] = [
 		name: 'Loum',
 		client: 'Loum',
 		year: 2026,
+		date: '2026-11-04',
 		category: 'Studio website',
 		services: ['Web design', 'Creative development', 'Infinite grid', 'Keystatic CMS'],
 		summary: 'An endless, draggable contact sheet for an independent Belgian design studio.',
@@ -158,6 +221,7 @@ export const projects: Project[] = [
 		name: 'Farmlize',
 		client: 'Farmlize',
 		year: 2026,
+		date: '2026-11-05',
 		category: 'Web app',
 		services: ['Product design', 'Illustration', 'Creative development', 'Maps'],
 		summary: 'A map of the farms, market gardeners and cheesemakers near you, drawn like a risograph print.',
@@ -219,6 +283,7 @@ export const projects: Project[] = [
 		name: 'Road to Glory',
 		client: 'Ourselves',
 		year: 2026,
+		date: '2026-11-11',
 		category: 'Editorial story',
 		services: ['Art direction', 'Editorial design', 'Illustration', 'Creative development'],
 		summary: 'Belgium at the 2018 World Cup, told as a scrolling fanzine of stickers, tickets and cut paper.',
@@ -278,6 +343,7 @@ export const projects: Project[] = [
 		name: 'Olfact',
 		client: 'Ourselves',
 		year: 2026,
+		date: '2026-11-17',
 		category: 'Editorial archive',
 		services: ['Art direction', 'Web design', 'Creative development', 'Research'],
 		summary: 'An independent archive of niche perfumery: real fragrances, read by house, by material and by feeling.',
@@ -331,3 +397,7 @@ export const projects: Project[] = [
 		},
 	},
 ];
+
+/** Les projets, du plus récent au plus ancien (`date`) : cet ordre vaut partout (orbite de
+ *  l'accueil, /work, numéros, projet suivant en bas de fiche). */
+export const projects: Project[] = [...all].sort((a, b) => b.date.localeCompare(a.date));

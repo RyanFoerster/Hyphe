@@ -76,5 +76,23 @@
 				"wait": 600
 			}
 		]
+	},
+	{
+		"name": "pip",
+		"url": "http://localhost:4322/work/pip",
+		"w": 1200,
+		"h": 630,
+		"wait": 5000,
+		"jpeg": 88,
+		"steps": [
+			{
+				"eval": "(()=>{const v=document.querySelector('video[data-motion]');v.pause();v.currentTime=2.8})()",
+				"wait": 1200
+			},
+			{
+				"eval": "document.head.insertAdjacentHTML('beforeend', '<style>.site-nav,.brand>div{display:none!important}[data-site-link]{visibility:hidden!important}</style>')",
+				"wait": 600
+			}
+		]
 	}
 ]
