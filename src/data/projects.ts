@@ -138,12 +138,12 @@ const all: Project[] = [
 			heroCaption: 'motion, the lantern lights up the lagoon',
 			// Le showreel (abyss-game/video/pip-showreel.mp4, 1600 × 900, 30 i/s, sans son, crf 27)
 			reel: { src: '/work/pip/reel.mp4', poster: '/work/pip/reel-poster.webp', caption: 'film, the game in thirty seconds' },
-			// Huit planches fixes (abyss-game/case/hd) et sept boucles (case/video-hd), en
-			// alternance ; la huitième boucle est la vidéo du haut de page
+			// Sept planches (abyss-game/case/hd), deux recadrages 4:5 de captures (case/shots) et six boucles (case/video-hd),
+			// en alternance ; la boucle 01 hero est la vidéo du haut de page
 			gallery: [
 				{ src: '/work/pip/wall.webp', ratio: '16/9', caption: 'the screens, from the first dive to the score' },
 				{ src: '/work/pip/stack.webp', ratio: '4/5', caption: 'the home and a dive' },
-				{ src: '/work/pip/pip.mp4', ratio: '4/5', caption: 'motion, Pip up close', kind: 'video', poster: '/work/pip/pip-poster.webp' },
+				{ src: '/work/pip/blue.webp', ratio: '4/5', caption: 'The Blue, the first metres' },
 				{ src: '/work/pip/abyss.webp', ratio: '4/5', caption: 'The Abyss, past three thousand metres' },
 				{ src: '/work/pip/dive.mp4', ratio: '16/9', caption: 'motion, hold to dive, collect pearls', kind: 'video', poster: '/work/pip/dive-poster.webp' },
 				{ src: '/work/pip/zones.webp', ratio: '16/9', caption: 'four seas, from The Blue to The Abyss' },
