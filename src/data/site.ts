@@ -33,6 +33,6 @@ export const site = {
 		{ name: 'Creative development', text: 'We write the code ourselves, so every detail moves the way it should.', items: ['Astro & React', 'Animation', 'Performance'] },
 		{ name: 'WebGL & 3D', text: 'Worlds in 3D that run right in the browser, like the flower above.', items: ['Three.js', 'Shaders', 'Generative'] },
 		{ name: 'Interactive installations', text: 'Screens and spaces that react when people come close.', items: ['Exhibitions', 'Events', 'Touch & motion'] },
-		{ name: 'Site redesigns', text: 'Your site has aged. We rebuild it so it looks like the work you do today.', items: ['Audit', 'New structure', 'Migration'] },
+		{ name: 'Games', text: 'Small games that run in the browser and that people play again, like Pip, our endless dive.', items: ['Web games', 'Brand activations', 'Leaderboards'] },
 	],
 };
